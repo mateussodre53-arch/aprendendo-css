@@ -6,8 +6,7 @@
 h1 {
     color: white;
     background-color: blueviolet;
-    margin: 0 auto;
-    padding: 150px 50px;
+    margin: auto;
     border-width: 10px;
     border-color: yellow;
     border-style: solid;
@@ -24,5 +23,45 @@ h1 {
 .texto{
     width: 80%;
     margin: auto;
-    background-color: darkorange;
+    background-color: rgb(29, 216, 44);}
+
+    #area-login {
+        margin: auto;
+        width: 200px;
+        border: 2px solid black;
+        padding: 50px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+ }
+
+ button{
+    
+    margin-top: 20px;
+    color: rgb(85, 1, 240);
+    background-color: bisque;
+    padding: 10X;
+    border-radius: 15PX;
+    border: 1px solid #ffff  
+ }
+
+ input{
+    background-color:aliceblue;
+    border-radius: 15px;
+    padding: 10px;
+ }
+input[type="email"]{
+    background-color: aquamarine;
+}
+
+#usuario {
+  background-color: rgb(255, 146, 127);
+  border-radius: 15px;
+  padding: 10px;
+
+button:hover{
+    background-color: #ffff ;
+    color: black;
+    border: solid 2px black;
+    font-size: 15px;
 }
